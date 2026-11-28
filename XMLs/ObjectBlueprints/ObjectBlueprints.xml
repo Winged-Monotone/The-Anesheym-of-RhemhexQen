@@ -398,6 +398,17 @@
     </object>
 
 
+<!--    <object Name="CrystWeb" Inherits="Web">-->
+<!--        <part Name="Render" DisplayName="crystalline web" Tile="terrain/sw_web.bmp" RenderString="015" ColorString="&amp;M" RenderLayer="3" RenderIfDark="false" />-->
+<!--        <part Name="Description" Short="Glistening silk was spun to a capture spiral and mounted on a series of bridge threads. Light strikes the shimmer-line making flares across it's beadling surface." />-->
+<!--        <part Name="Physics" Solid="false" Takeable="false" Weight="5" Temperature="-250" SpecificHeat="0" FreezeTemperature="-9999" BrittleTemperature="-9999" FlameTemperature="500" VaporTemperature="300" />-->
+<!--        <stat Name="Hitpoints" Value="150" />-->
+<!--        <part Name="Sticky" DestroyOnBreak="true" />-->
+<!--        <part Name="Temporary" Duration="500" />-->
+<!--&lt;!&ndash;        <part Name="DropOnDeath" Blueprints="PlaceHolder" />&ndash;&gt;-->
+<!--    </object>-->
+
+
     <object Name="anesheym statue" Inherits="Statue">
         <part Name="Render" DisplayName="anesheym statue" RenderString="005" ColorString="&amp;K"
               Tile="WingyTextures/creatures/bugstatue1.png" TileColor="&amp;M" DetailColor="y" Occluding="true"/>
@@ -3342,6 +3353,7 @@
         <part Name="Commerce" Value="100"/>
         <tag Name="LongSighClearance" Value="0"/>
         <tag Name="ExcludeFromDynamicEncounters"/>
+        <part Name="NoDamage" />
     </object>
 
     <object Name="Emerald Security Credentials" Inherits="Base LongSigh Security Credentials">
@@ -3851,7 +3863,6 @@
         <part Name="MoveCostMultiplier" Amount="-5"/>
         <tag Name="EquipSound" Value="sfx_equip_armor_leather"/>
         <stag Name="Movement"/>
-        <part Name="KeraciteGreavesArmorProperties" />
     </object>
 
     <object Name="Glittercloth Banded Leotard" Inherits="BaseTierBody7_AV">

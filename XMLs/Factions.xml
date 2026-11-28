@@ -4,7 +4,11 @@
              InitialPlayerReputation="150">
     </faction>
 
-    <faction Name="Amalgam" DisplayName="Vitaen Amalgamate" Old="false" FormatWithArticle="true"
+    <faction Name="Amalgam"
+             Visible="false"
+             DisplayName="Vitaen Amalgamate" 
+             Old="false" 
+             FormatWithArticle="true"
              InitialPlayerReputation="-400">
     </faction>
 </factions>

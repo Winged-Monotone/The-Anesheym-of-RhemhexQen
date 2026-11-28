@@ -8,7 +8,7 @@
             <text>
                 How'd yah get down 'ere, ai?
                 
-                Oi, lis'sen. We're a freindly folk at heart, but we lock our gates for a reason. Har'ship was done to us. I can't abide yah sneakin in here, yeah? Talk with Ditzy-Ditz, and she'll set you straighy on gettin' in proper. yeah?
+                Oi, lis'sen. We're a freindly folk at heart, but we lock our gates for a reason. Har'ship was done to us. I can't abide yah sneakin in here, yeah? Talk with Ditzy-Ditz, and she'll set you straight on gettin' in proper. Yeah?
             </text>
             <choice ID="Trade" Load="Remove"/>
             <choice GotoID="End"> ... </choice>
@@ -18,11 +18,13 @@
             <text>
                 Hoy! Welcome to' the galley, mate! Me name be Chymero! The chief chef o' dis place.
 
-                I hear ye've done a lot t' help us! I be grateful, The loss o' our kin has saddened us, put a hole in our hearts. We've strived t' show kindness 'n warmth t' others, no matter the look or shape.
+                I hear ye've done a lot t' help us! I be grateful, The loss o' our nytlin's has saddened us, put a hole in our hearts. We've strived t' show kindness 'n warmth t' others, no matter the look or shape.
 
                 Now look where it got us? Strugglin'.
 
                 But forget all dat, aye? Ye've done much fer us, friend. 'Ere, 'ave a look at our stock if ye ever got a hankerin' fer somethin'.
+                
+                Got fresh olfah on the menu t'day and sacchar chips right out the oven!
             </text>
             <choice Target="End">I desire nothing. Live and drink.</choice>
         </node>
