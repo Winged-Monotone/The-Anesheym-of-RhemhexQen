@@ -647,6 +647,7 @@
   </cell>
   <cell X="78" Y="1">
     <object Name="WornSterileTile"></object>
+    <object Name="Hatch StairsUp"></object>
   </cell>
   <cell X="79" Y="1">
     <object Name="MarbleFloor"></object>
